@@ -1,16 +1,24 @@
-# React + Vite
+# 🛒 Loja Virtual React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+1. `npm install`
+2. `npm run dev`
+3. http://localhost:5173
 
-Currently, two official plugins are available:
+## 📚 RESPOSTAS TEÓRICAS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**1. O que são props no React?**  
+Props (propriedades) são dados que um componente pai envia para um componente filho através de atributos. Funcionam como parâmetros de função, permitindo que o componente filho receba e exiba informações dinâmicas, como nome, preço e descrição do produto.
 
-## React Compiler
+**2. Qual a vantagem de usar componentes?**  
+- **Reutilização**: Mesmo código usado várias vezes  
+- **Organização**: Código dividido em partes menores e lógicas
+- **Manutenção**: Mais fácil encontrar e corrigir problemas
+- **Colaboração**: Cada pessoa trabalha em componentes diferentes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**3. O que é um componente reutilizável?**  
+É um componente que pode ser utilizado múltiplas vezes na aplicação, recebendo diferentes valores através de props. No projeto, o `Card.jsx` é reutilizável porque mostra camiseta, calça, tênis e mochila com os mesmos props, mas dados diferentes.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**4. Qual a função do componente pai (App)?**  
+O `App.jsx` é o componente raiz que contém os dados dos produtos em um array e passa estes dados (via props) para o componente `List.jsx`. Ele funciona como o "controlador principal" que organiza a hierarquia e fluxo de dados da aplicação.
+---
+**Aluno:** Matheus Souza Libardi 
